@@ -2,7 +2,7 @@
 // Copies POST.json from the repository root to /output/POST.json, where the
 // gate reads the X post address. The entry is the post itself: a quote of
 // @GoBull_AI's waitlist post with an agent-made poster, ranked by its
-// likes + reposts + quotes at the deadline.
+// likes + reposts + quotes at the deadline (29 Dec 2026, 16:00 WIB).
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
